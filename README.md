@@ -83,25 +83,6 @@
 | `cacheMaxEntries` | `256` | 缓存条目上限（16–1024） |
 | `hardLineCap` | `4096` | Tooltip 硬性行数上限（100–16384） |
 
-## 从源码构建
-
-需要 JDK 21 和 Gradle 8.10.2（仓库暂未包含 Gradle Wrapper）。
-
-```bash
-git clone git@github.com:TiecodeUser/TooltipFix.git
-cd TooltipFix
-gradle build
-```
-
-构建产物位于 `build/libs/`。首次构建需要联网下载 Minecraft、Fabric Loom 与依赖。
-
-## 持续集成
-
-仓库已配置 GitHub Actions 工作流 [`.github/workflows/build.yml`](.github/workflows/build.yml)：
-
-- 每次 push、Pull Request 以及手动触发时自动构建；
-- 使用 JDK 21、Gradle 8.10.2；
-- 构建成功后上传 `build/libs/*.jar` 作为 Artifact，保留 30 天。
 
 ## 项目结构
 
@@ -124,3 +105,4 @@ src/main/java/com/qwen/tooltipfix/
 ## 许可证
 
 本项目使用 [MIT License](LICENSE) 开源。
+
