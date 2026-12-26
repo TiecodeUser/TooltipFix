@@ -29,7 +29,8 @@ public final class HealthBarRenderer {
 
         String label = health >= 100 ? "99+" : Integer.toString(Math.max(0, health));
         TextRenderer font = MinecraftClient.getInstance().textRenderer;
-        context.drawTextWithShadow(font, label, x + WIDTH + 4, y, COLOR_TEXT);
+        // 留 2px 间隙，避免 "99+" 与右侧饥饿值图标重叠。
+        context.drawTextWithShadow(font, label, x + WIDTH + 2, y, COLOR_TEXT);
     }
 
     private static void drawBar(DrawContext context, int x, int y,
