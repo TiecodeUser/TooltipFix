@@ -15,6 +15,9 @@ public final class TooltipFixConfig implements ConfigData {
     public boolean enabled = true;
 
     @ConfigEntry.Category("display")
+    public boolean healthBarEnabled = true;
+
+    @ConfigEntry.Category("display")
     @ConfigEntry.BoundedDiscrete(min = 4, max = 60)
     public int maxVisibleLines = 20;
 
