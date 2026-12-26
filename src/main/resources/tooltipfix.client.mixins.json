@@ -1,0 +1,1 @@
+{"required": true, "package": "com.qwen.tooltipfix.mixin", "compatibilityLevel": "JAVA_21", "client": ["DrawContextMixin", "MouseMixin", "ScreenMixin"], "injectors": {"defaultRequire": 1}}
